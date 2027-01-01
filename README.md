@@ -103,6 +103,7 @@ npm test
 ```
 
 **Latest test results:**
+
 - Total tests: 39
 - Passed: 39
 - Failed: 0
@@ -144,9 +145,39 @@ The repository includes separate commits for the three reported complaints:
 
 An additional commit contains the supporting application files, documentation and CI configuration.
 
-## Screenshots
+## Screenshot Evidence
 
-Screenshots demonstrating the corrected booking behaviour will be included in the repository under the `screenshots` folder.
+The following screenshots demonstrate the reported issues and their corrected behaviour.
+
+### C2 – Saturday Late Booking Slot
+
+**Before Fix – Saturday 23:00–00:00 slot missing**
+
+![C2 Before Fix](screenshots/C2/C2-before.png)
+
+**After Fix – Saturday 23:00–00:00 slot available**
+
+![C2 After Fix](screenshots/C2/C2-after.png)
+
+### C3 – Incorrect Peak Pricing
+
+**Before Fix – 17:00 slot charged at off-peak price**
+
+![C3 Before Fix](screenshots/C3/C3-before.png)
+
+**After Fix – 17:00 slot charged at peak price**
+
+![C3 After Fix](screenshots/C3/C3-after.png)
+
+### C5 – Indian Phone Number Validation
+
+**Before Fix – Valid Indian number with +91 rejected (reproduced baseline)**
+
+![C5 Before Fix](screenshots/C5/C5-before.png)
+
+**After Fix – Indian phone number accepted successfully**
+
+![C5 After Fix](screenshots/C5/C5-after.png)
 
 ## Conclusion
 
